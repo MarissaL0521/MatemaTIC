@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso: Matemáticas Básicas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Curso: MatemaTICS</h1>
+        <nav>
+            <ul>
+                <li><a href="#" class="nav-link" data-seccion="inicio">Inicio</a></li>
+                <li><a href="#" class="nav-link" data-seccion="unidad1">Unidad 1</a></li>
+                <li><a href="#" class="nav-link" data-seccion="unidad2">Unidad 2</a></li>
+                <li><a href="#" class="nav-link" data-seccion="unidad3">Unidad 3</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- INICIO -->
+        <section id="inicio" class="activo">
+            <h2>Bienvenida</h2>
+            <p>Bienvenido al curso de <strong>MatemaTICS</strong>. En este curso podrás aprender y reforzar tus conocimientos sobre las Matemáticas de manera dinámica.</p>
+            <img src="logoMatemaTIC.png" alt="LogoMatemaTICS" width="400">
+        </section>
+        <!-- UNIDAD 1 -->
+        <section id="unidad1" class="oculto">
+            <h2>Unidad 1: Números de 1 al 100</h2>
+            <p>En esta unidad exploraremos los números del 1 al 100.</p>
+            <video controls width="400">
+                <source src="números del 1 al 100.mp4" type="video/mp4">
+            </video>
+            <button class="boton-actividad" data-unidad="1">Actividad Unidad 1</button>
+        </section>
+<!-- UNIDAD 2 -->
+        <section id="unidad2" class="oculto">
+            <h2>Unidad 2: Sumas Básicas</h2>
+            <p>En esta unidad aprenderemos a cómo hacer sumas básicas.</p>
+            <video controls width="400">
+                <source src="Sumas Básicas.mp4" type="video/mp4">
+            </video>
+            <button class="boton-actividad" data-unidad="2">Actividad Unidad 2</button>
+        </section>
+<!-- UNIDAD 3 -->
+        <section id="unidad3" class="oculto">
+            <h2>Unidad 3: Restas Básicas</h2>
+            <p>En esta unidad aprenderemos a cómo hacer restas básicas.</p>
+            <video controls width="400">
+                <source src="Restas Básicas.mp4" type="video/mp4">
+            </video> 
+            <button class="boton-actividad" data-unidad="3">Actividad Unidad 3</button>
+        </section>
+    </main>
+<!-- SECCIÓN DE ACTIVIDAD -->
+    <div id="actividad" class="oculto">
+        <h3>Actividad Interactiva</h3>
+        <p id="pregunta"></p>
+        <div id="opciones"></div>
+        <button id="cerrar">Cerrar actividad</button>
+    </div>
+<footer>
+        <p>© 2025 - Curso: MatemaTICS sobre Matemáticas Básicas.  | Licenciatura en Tecnología Educativa</p>
+    </footer>
+    <script src="funciones.js"></script>
+</body>
+</html>
